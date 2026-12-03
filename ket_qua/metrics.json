@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9230769230769231,
+  "macro_f1": 0.8817178070536581,
+  "test_images": 156,
+  "epochs_completed": 15,
+  "dataset": "E:\\WebCayCon\\Dataset_CayCon_AnhRo\\Dataset_CayCon_AnhRo",
+  "split_note": "Chia tam; chua xac minh doc lap theo ca the cay"
+}
